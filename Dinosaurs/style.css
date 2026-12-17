@@ -1,0 +1,18 @@
+body{
+    background-color: black;
+}
+
+p{
+color:white;
+font-family: Tahoma;
+text-align: left;
+font-size: 12;
+
+}
+
+h1{
+color:white;
+font-family: verdana;
+text-align: center;
+font-size: 40pt
+}
